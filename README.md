@@ -84,11 +84,13 @@ Tested in Claude Code. I haven't tested it on claude.ai or Claude Desktop.
 
 ## What it reads and sends
 
-The plugin is one skill made of Markdown files. It has no server, scripts, hooks or tracking, and nothing is sent to Digital Craft Workshop.
+The plugin is one skill made of Markdown files. It has no server, scripts, hooks or tracking, and it sends nothing to Digital Craft Workshop.
 
-- It reads the article you give it. If you give it a link, Claude fetches that page. For a Substack post it may also request the post's text from the same site's public API.
+- It reads the article you give it. If you give it a link, Claude fetches that page. For a Substack post it may also run a `curl` command that downloads the post's text from the same site's public API.
 - Claude processes the article like anything else you put in a session.
-- It saves one Markdown file in your project, and may use a scratch file to count words. The storyboard stays there until you delete it.
+- It saves one Markdown file in your project, and may use a scratch file and a shell command to count words. The files stay on your side until you delete them.
+
+The details are in the [privacy policy](https://github.com/DannyRusnok/article-to-storyboard/blob/main/PRIVACY.md).
 
 ## Help
 

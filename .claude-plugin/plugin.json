@@ -1,13 +1,14 @@
 {
   "name": "article-to-storyboard",
   "displayName": "Article to Storyboard",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Turns one article into a 30-60 second reel script and a scene-by-scene storyboard with image prompts.",
   "author": { "name": "Digital Craft Workshop" },
   "homepage": "https://github.com/DannyRusnok/article-to-storyboard",
   "repository": "https://github.com/DannyRusnok/article-to-storyboard",
   "documentationUrl": "https://github.com/DannyRusnok/article-to-storyboard#readme",
   "supportUrl": "https://github.com/DannyRusnok/article-to-storyboard/issues",
+  "privacyPolicyUrl": "https://github.com/DannyRusnok/article-to-storyboard/blob/main/PRIVACY.md",
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["storyboard", "reels", "shorts", "video-script", "content-repurposing"]
