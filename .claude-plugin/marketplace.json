@@ -1,0 +1,12 @@
+{
+  "name": "article-to-storyboard",
+  "description": "Article-to-Storyboard by Digital Craft Workshop",
+  "owner": { "name": "Digital Craft Workshop" },
+  "plugins": [
+    {
+      "name": "article-to-storyboard",
+      "source": "./",
+      "description": "Turns one article into a reel script and a scene-by-scene storyboard."
+    }
+  ]
+}

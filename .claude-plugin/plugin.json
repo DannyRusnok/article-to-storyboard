@@ -1,0 +1,9 @@
+{
+  "name": "article-to-storyboard",
+  "version": "1.0.0",
+  "description": "Turns one article into a 30-60 second reel script and a scene-by-scene storyboard with image prompts.",
+  "author": { "name": "Digital Craft Workshop" },
+  "homepage": "https://github.com/DannyRusnok/article-to-storyboard",
+  "repository": "https://github.com/DannyRusnok/article-to-storyboard",
+  "keywords": ["storyboard", "reels", "shorts", "video-script", "content-repurposing"]
+}
