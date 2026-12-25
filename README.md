@@ -24,8 +24,18 @@ Start a new session after installing.
 
 ## Use
 
+Three prompts to start with:
+
 ```
 Make a reel storyboard from this post: https://example.com/p/my-post
+```
+
+```
+Turn drafts/my-article.md into a 30 second video script and storyboard. Just run it, no questions.
+```
+
+```
+Script this article as a reel. It isn't published anywhere, so don't promise a link: [paste the text]
 ```
 
 You can also call it directly with `/article-to-storyboard:article-to-storyboard` followed by a link or a file path.
@@ -71,6 +81,18 @@ One scene from the storyboard:
 It stops at the plan. You still record the voice, make the images, add captions and edit the reel.
 
 Tested in Claude Code. I haven't tested it on claude.ai or Claude Desktop.
+
+## What it reads and sends
+
+The plugin is one skill made of Markdown files. It has no server, scripts, hooks or tracking, and nothing is sent to Digital Craft Workshop.
+
+- It reads the article you give it. If you give it a link, Claude fetches that page. For a Substack post it may also request the post's text from the same site's public API.
+- Claude processes the article like anything else you put in a session.
+- It saves one Markdown file in your project, and may use a scratch file to count words. The storyboard stays there until you delete it.
+
+## Help
+
+If something breaks, [open an issue](https://github.com/DannyRusnok/article-to-storyboard/issues) with the prompt you used and what happened. If a link comes back as a summary or stops early, paste the full text instead.
 
 ## Want the rest done too?
 
